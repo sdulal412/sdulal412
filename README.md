@@ -1,4 +1,5 @@
 # 👋 Hi, I’m [Sushil](https://codeberg.org/sdulal412)
+I write code and stuff.
 
 ## Connect
  <a href="https://www.linkedin.com/in/sdulal412/">
